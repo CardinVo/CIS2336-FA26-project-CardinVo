@@ -1,1 +1,82 @@
-<!-- start your front-end with this file-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Book a Room - UH Sugar Land Student Center</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js"></script>
+</head>
+<body onload="setDateLimits()">
+
+  <header>
+    <a class="brand" href="index.html">
+      <img class="logo" src="images/mascot.png" alt="UH cougar logo">
+      UH Sugar Land Student Center
+    </a>
+
+    <button id="menu-button" onclick="toggleMenu()">Menu</button>
+
+    <nav id="menu">
+      <a href="index.html">Home</a>
+      <a href="FAQ.html">FAQ</a>
+      <a class="current" href="booking.html">Book a Room</a>
+      <a href="reference.html">References</a>
+    </nav>
+  </header>
+
+  <h1>Book a Room</h1>
+  <p>Fill out every field. Each booking is one hour, and rooms are open from 8:00 AM to 8:00 PM.</p>
+
+  <form id="booking-form" onsubmit="return submitForm()" novalidate>
+
+    <label for="name">Full name</label>
+    <input type="text" id="name" name="name" autocomplete="name" required onblur="validateName()">
+    <span class="error" id="name-error"></span>
+
+    <label for="email">UH email</label>
+    <input type="email" id="email" name="email" autocomplete="email" placeholder="name@uh.edu" required onblur="validateEmail()">
+    <span class="error" id="email-error"></span>
+
+    <label for="room">Room</label>
+    <select id="room" name="room" required onchange="validateRoom()">
+      <option value="">Choose a room</option>
+      <option value="Room 101">Room 101 - Quiet Study Room</option>
+      <option value="Room 102">Room 102 - Group Study Room</option>
+      <option value="Room 103">Room 103 - Computer Lab</option>
+      <option value="Room 104">Room 104 - Meeting Room</option>
+      <option value="Room 105">Room 105 - Event Room</option>
+    </select>
+    <span class="error" id="room-error"></span>
+
+    <label for="date">Date</label>
+    <input type="date" id="date" name="date" required onchange="validateDate()">
+    <span class="error" id="date-error"></span>
+
+    <label for="time">Time</label>
+    <select id="time" name="time" required onchange="validateTime()">
+      <option value="">Choose a time</option>
+      <option value="08:00">8:00 AM - 9:00 AM</option>
+      <option value="09:00">9:00 AM - 10:00 AM</option>
+      <option value="10:00">10:00 AM - 11:00 AM</option>
+      <option value="11:00">11:00 AM - 12:00 PM</option>
+      <option value="12:00">12:00 PM - 1:00 PM</option>
+      <option value="13:00">1:00 PM - 2:00 PM</option>
+      <option value="14:00">2:00 PM - 3:00 PM</option>
+      <option value="15:00">3:00 PM - 4:00 PM</option>
+      <option value="16:00">4:00 PM - 5:00 PM</option>
+      <option value="17:00">5:00 PM - 6:00 PM</option>
+      <option value="18:00">6:00 PM - 7:00 PM</option>
+      <option value="19:00">7:00 PM - 8:00 PM</option>
+    </select>
+    <span class="error" id="time-error"></span>
+
+    <button type="submit" class="button">Book room</button>
+  </form>
+
+  <p id="form-message" class="message"></p>
+
+  <div class="stripe"></div>
+
+</body>
+</html>
