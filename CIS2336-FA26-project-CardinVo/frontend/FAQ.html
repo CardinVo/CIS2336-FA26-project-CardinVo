@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FAQ - UH Sugar Land Student Center</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js"></script>
+</head>
+<body>
+
+  <header>
+    <a class="brand" href="index.html">
+      <img class="logo" src="images/mascot.png" alt="UH cougar logo">
+      UH Sugar Land Student Center
+    </a>
+
+    <button id="menu-button" onclick="toggleMenu()">Menu</button>
+
+    <nav id="menu">
+      <a href="index.html">Home</a>
+      <a class="current" href="FAQ.html">FAQ</a>
+      <a href="booking.html">Book a Room</a>
+      <a href="reference.html">References</a>
+    </nav>
+  </header>
+
+  <h1>Frequently Asked Questions</h1>
+  <p>Click a question to see the answer.</p>
+
+  <button class="question" onclick="toggleAnswer(this)">Where is the Student Center?</button>
+  <div class="answer">
+    <p>The Student Center is on the University of Houston Sugar Land campus. Look for the building next to the College of Technology.</p>
+  </div>
+
+  <button class="question" onclick="toggleAnswer(this)">How do I book a room?</button>
+  <div class="answer">
+    <p>Click Book a Room in the menu, choose a room, pick a date and time, and press submit.</p>
+  </div>
+
+  <button class="question" onclick="toggleAnswer(this)">Does it cost anything to reserve a room?</button>
+  <div class="answer">
+    <p>No. Reserving a room is free for UH students.</p>
+  </div>
+
+  <button class="question" onclick="toggleAnswer(this)">How long can I keep a room?</button>
+  <div class="answer">
+    <p>Each booking can last up to 2 hours. If you need more time, make a second booking after your first one ends.</p>
+  </div>
+
+  <button class="question" onclick="toggleAnswer(this)">Can I bring food and drinks into the rooms?</button>
+  <div class="answer">
+    <p>Drinks with a lid are fine. Please eat meals in the common areas and throw away your trash before you leave.</p>
+  </div>
+
+  <div class="stripe"></div>
+
+</body>
+</html>
