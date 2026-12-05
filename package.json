@@ -1,0 +1,12 @@
+{
+  "name": "CIS2336-FA26-project-CardinVo",
+  "version": "1.0.0",
+  "lockfileVersion": 3,
+  "requires": true,
+  "description": "Room booking website for the UH Sugar Land Student Center",
+  "main": "backend/app.js",
+  "packages": {},
+  "scripts": {
+    "start": "node backend/app.js"
+  }
+}
