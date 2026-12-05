@@ -1,0 +1,11 @@
+{
+  "name": "uh-sugar-land-student-center",
+  "version": "1.0.0",
+  "main": "backend/app.js",
+  "scripts": {
+    "start": "node backend/app.js"
+  },
+  "dependencies": {npm.cmd install
+    "express": "^4.21.2"
+  }
+}
