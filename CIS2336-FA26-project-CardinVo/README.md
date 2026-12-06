@@ -1,6 +1,5 @@
+A web application built with Node.js and Express for the UH Sugar Land Student Center
 
-
-```text
 project-folder/
 ├── frontend/
 │   ├── index.html  (Homepage)
@@ -13,7 +12,6 @@ project-folder/
 │   └── app.js
 ├── package.json
 └── README.md
-```
 
 In VS code, open a terminal in the project root (the folder containing both `frontend` and `backend`) and run:
 
